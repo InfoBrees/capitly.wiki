@@ -1,16 +1,6 @@
----
-
-title: Software Project Guidelines
-author: Team
-version: 1.0
-description: Simple and consistent rules for naming, structure, and Git usage in a software project.
-----------------------------------------------------------------------------------------------------
-
 # Software Project Guidelines
 
 A concise guide for keeping a project clean, consistent, and easy to work with.
-
-[TOC]
 
 ---
 
