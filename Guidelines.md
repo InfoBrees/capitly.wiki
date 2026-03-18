@@ -189,7 +189,7 @@ or:
 
 ---
 
-## Example
+## Issue Example
 
 ```
 # Task
@@ -197,11 +197,11 @@ or:
 Implement user authentication.
 
 # Requirements
-- login endpoint
-- validation
-- error handling
+[] login endpoint
+[] validation
+[] error handling
 
 # Output
-- working API
-- tests included
+[] working API
+[] tests included
 ```
