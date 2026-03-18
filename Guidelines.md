@@ -17,7 +17,7 @@ A concise guide for keeping a project clean, consistent, and easy to work with.
 
 | type       | convention | example           |
 | ---------- | ---------- | ----------------- |
-| files      | kebab-case | `user-service.ts` |
+| files      | camelCase | `userService.ts` |
 | config     | lowercase  | `dockerfile`      |
 | classes    | PascalCase | `UserService.ts`  |
 | components | PascalCase | `UserCard.jsx`    |
@@ -52,31 +52,10 @@ avoid:
 ### Format
 
 ```
-<type>/<short-description>
+<issuenr>-<type>-<short-description>
 ```
 
-### Types
-
-* `feature/` new features
-* `fix/` bug fixes
-* `hotfix/` urgent fixes
-* `chore/` maintenance
-* `docs/` documentation
-* `refactor/` code improvements
-
-### Examples
-
-```
-feature/user-auth
-fix/login-error
-refactor/auth-flow
-```
-
-optional:
-
-```
-feature/JIRA-123-user-auth
-```
+Creating branch through issue automatically generates name accepted by guidelines.
 
 ---
 
@@ -97,27 +76,7 @@ feature/JIRA-123-user-auth
 ### Rules
 
 * use present tense
-* keep under ~72 characters
 * add details in body if needed
-
----
-
-## Project Structure
-
-```
-/src
-  /features
-  /shared
-  /utils
-/tests
-/docs
-```
-
-### Guidelines
-
-* separate business logic from infrastructure
-* reuse code via `shared` or `utils`
-* mirror structure in tests
 
 ---
 
@@ -150,9 +109,9 @@ or:
 
 ### Do
 
-* use a formatter (prettier)
-* use a linter (eslint)
-* automate checks (pre-commit hooks)
+* use a formatter
+* use a linter
+* automate checks
 
 ### Don't
 
@@ -161,47 +120,14 @@ or:
 
 ---
 
-## Git Workflow
-
-### Steps
-
-1. create branch from `main`
-2. implement changes
-3. commit with clear messages
-4. open pull request
-5. review and merge
-
----
-
 ## Best Practices
 
 ### Do
 
 * keep branches focused (one feature per branch)
-* keep pull requests small
 * write clear descriptions
 * delete merged branches
 
 ### Don't
 
 * mix unrelated changes
-* create large, hard-to-review PRs
-
----
-
-## Issue Example
-
-```
-# Task
-
-Implement user authentication.
-
-# Requirements
-[] login endpoint
-[] validation
-[] error handling
-
-# Output
-[] working API
-[] tests included
-```
