@@ -2,4 +2,4 @@ Welcome to the capitly wiki!
 
 This is the home page. Currently there is nothing to see here.
 
-Guidelines for the project: 
+Guidelines for the project: https://github.com/InfoBrees/capitly/wiki/Guidelines
