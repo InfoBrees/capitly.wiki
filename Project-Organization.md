@@ -1,5 +1,3 @@
-# Project Organization
-
 This project follows a structured workflow to ensure smooth progress and effective collaboration. Please read these guidelines before contributing.
 
 ---
