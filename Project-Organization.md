@@ -19,29 +19,29 @@ This project follows a structured workflow to ensure smooth progress and effecti
 ## Contributing Guidelines
 
 ### Picking Issues
-- Take any issue that fits the **current milestone**.
-- Make sure it aligns with your availability before starting.
+- Select any issue that fits the **current milestone**.
+- Ensure it matches your availability and expertise before starting.
 
 ### Commitment
-- Once you take an issue, **finish it before starting another**.
-- Avoid leaving issues unfinished, as it can block progress.
+- Once you take an issue, **complete it before starting another**.
+- Avoid leaving issues unfinished, as this can block progress.
 
 ### Communication
-- If you encounter blockers or delays, **update the issue or team immediately**.
+- If you encounter blockers or delays, **inform the team immediately** by updating the issue or relevant channel.
 
 ---
 
 ## Pull Requests (PRs)
-- Create a PR **from a separate branch** for each issue or feature.
-- Link the PR to the corresponding issue with `#issue-number`.
-- Include a **clear description** of what the PR changes and why.
-- Keep PRs **focused and small** to simplify review.
+- Always link the PR to the corresponding issue using `closes #issue-number`.
 - Use the repository’s PR template if available.
+- If the work does not yet require a review, open the PR as a **draft**.
 
 ---
 
 ## Code Reviews
-- Reviewers should provide **constructive feedback** focusing on correctness, readability, and maintainability.
-- Contributors should **address comments promptly** before merging.
-- Only approve PRs once all automated checks and tests pass.
-- Merge PRs according to the repository’s strategy (e.g., squash, merge commit, or rebase).
+- Provide **constructive feedback**, focusing on correctness, readability, and maintainability.
+- Only approve PRs once **all automated checks and tests pass**.
+- Merge PRs according to the repository’s merge strategy (e.g., squash, merge commit, or rebase).
+- When you need a review:
+  - Assign a reviewer.
+  - Move the issue to the **‘Review’ column** to indicate it’s ready for review.
