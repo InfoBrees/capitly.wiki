@@ -85,14 +85,14 @@ Creating branch through issue automatically generates name accepted by guideline
 ### File Naming
 
 ```
-user-service.ts
-user-service.test.ts
+userService.ts
+userService.test.ts
 ```
 
 or:
 
 ```
-/__tests__/user-service.test.ts
+/__tests__/userService.test.ts
 ```
 
 ---
