@@ -1,5 +1,3 @@
-# Technical Guidelines
-
 A concise guide for keeping a project clean, consistent, and easy to work with.
 
 ---
