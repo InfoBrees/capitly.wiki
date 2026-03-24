@@ -69,14 +69,32 @@ Creating branch through issue automatically generates name accepted by guideline
 
 ### Examples
 
-* `feat: add login endpoint`
-* `fix: handle null pointer`
-* `docs: update readme`
+* `feat(#13): add login endpoint`
+* `fix(#8): handle null pointer`
+* `docs(#5): update readme`
 
 ### Rules
 
 * use present tense
 * add details in body if needed
+
+---
+
+## Pull Request (PRs)
+
+### Format
+
+```
+<issue-type>(#<issue-nr>): <issue-title> 
+``` 
+
+### Examples
+
+`feat: add login endpoint` - issue with number 13
+
+to
+
+`feat(#13): add login endpoint` - pull request
 
 ---
 
