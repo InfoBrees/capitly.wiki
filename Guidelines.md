@@ -64,7 +64,7 @@ Creating branch through issue automatically generates name accepted by guideline
 ### Format
 
 ```
-<type>: <short description>
+<type>(#<nr>): <short description>
 ```
 
 ### Examples
