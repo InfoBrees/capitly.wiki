@@ -18,7 +18,7 @@ This project follows a structured workflow to ensure smooth progress and effecti
 
 ### Picking Issues
 - Select any issue that fits the **current milestone**.
-- Ensure it matches your availability and expertise before starting.
+- Ensure it matches your availability before starting.
 
 ### Commitment
 - Once you take an issue, **complete it before starting another**.
